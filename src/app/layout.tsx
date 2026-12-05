@@ -15,7 +15,7 @@ const sora = Sora({
 });
 
 const REPO_NAME = "rahman-leon-portfolio";
-const USERNAME = "rahamanleon";
+const USERNAME = "leox28";
 const SITE_URL = `https://${USERNAME}.github.io/${REPO_NAME}/`;
 const SITE_NAME = "Rahman Leon";
 const DESCRIPTION =
